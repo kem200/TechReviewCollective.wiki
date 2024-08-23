@@ -83,3 +83,16 @@
 
 - **DELETE /api/review-images/:id**
   - Deletes a review image.
+## User Profiles
+
+- **GET /api/users/:id**
+  - Returns the information for one user, including their profile details.
+
+- **GET /api/users/:id/profile**
+  - Returns the profile information for a specific user, including their username, bio, profile picture, and a list of their reviews and ratings.
+
+- **PUT /api/users/:id/profile**
+  - Updates the profile information for a specific user (e.g., display name, bio, profile picture).
+
+- **DELETE /api/users/:id/profile**
+  - Deletes the user's profile, which also removes or anonymizes their reviews and ratings.
