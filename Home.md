@@ -38,7 +38,7 @@ The goal of TechReviewCollective is to create a reliable and community-driven sp
 
 ## Contribution
 
-TechReviewCollective is built with collaboration in mind. We welcome contributions from developers and tech enthusiasts alike. Whether you want to suggest new features, report bugs, or improve the codebase, your input is valuable. 
+TechReviewCollective is built with collaboration in mind. We welcome contributions from tech enthusiasts. Whether you want to suggest new features, or report bugs, your input is valuable. 
 
 
 
