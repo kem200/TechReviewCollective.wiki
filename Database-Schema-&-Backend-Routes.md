@@ -37,11 +37,11 @@
   - Suggests edits to the information for one product.
 
 ## Reviews
-- **GET /api/reviews/**
-  - Returns the information for all reviews.
+- **GET /api/products/:product_id/reviews/**
+  - Returns the information for all reviews for a specific product.
 
-- **POST /api/reviews/**
-  - Creates a new review.
+- **POST /api/products/:product_id/reviews/**
+  - Creates a new review for a specific product.
 
 - **GET /api/reviews/:id**
   - Returns the information for one review.
@@ -53,11 +53,11 @@
   - Deletes a review.
 
 ## Ratings
-- **GET /api/ratings/**
-  - Returns the information for all ratings.
+- **GET /api/products/:product_id/ratings/**
+  - Returns the information for all ratings for a specific product.
 
-- **POST /api/ratings/**
-  - Creates a new rating.
+- **POST /api/products/:product_id/ratings/**
+  - Creates a new rating for a specific product.
 
 - **GET /api/ratings/:id**
   - Returns the information for one rating.
@@ -69,11 +69,11 @@
   - Deletes a rating.
 
 ## Review Images
-- **GET /api/review-images/**
-  - Returns the information for all review images.
+- **GET /api/reviews/:review_id/review-images/**
+  - Returns the information for all review images for a specific review.
 
-- **POST /api/review-images/**
-  - Uploads a new image for a review.
+- **POST /api/reviews/:review_id/review-images/**
+  - Uploads a new image for a specific review.
 
 - **GET /api/review-images/:id**
   - Returns the information for one review image.
